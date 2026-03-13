@@ -1,16 +1,15 @@
-<h1 align="center">Hi 👋, I'm Eduardo</h1>
-- 🌱 I’m currently learning **C and C++ on the Common Core of 42 Madrid**
+<h1 align="center">Eduardo Blázquez</h1>
 
-- 📫 How to reach me **edu70347@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/eduardo-bl%C3%A1zquez-b38645307/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/eduardo-bl%c3%a1zquez-b38645307/" height="30" width="40" /></a>
+<p align="center">
+Systems programming student at 42 Madrid
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+I enjoy understanding how computers work from the inside out:  
+memory, processes, concurrency and low-level programming.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=edublazq&show_icons=true&locale=en" alt="edublazq" /></p>
+Currently working mainly with:
 
-
+- C
+- C++
+- Algorithms and data structures
+- UNIX systems
